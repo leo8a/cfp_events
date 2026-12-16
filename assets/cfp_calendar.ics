@@ -79,9 +79,9 @@ ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AGNTSummit Sydney
-DTSTART;TZID=Europe/Madrid:20271204T000000
-DTEND;TZID=Europe/Madrid:20271204T235959
-DTSTAMP:20271204T001500Z
+DTSTART;TZID=Europe/Madrid:20270303T000000
+DTEND;TZID=Europe/Madrid:20270303T235959
+DTSTAMP:20270303T001500Z
 DESCRIPTION:https://events.linuxfoundation.org/agntsummit-sydney/
 LOCATION:Sydney\, Australi
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
