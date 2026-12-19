@@ -98,6 +98,15 @@ LOCATION:Vancouver\, C
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Overture Member Summit
+DTSTART;TZID=Europe/Madrid:20270228T000000
+DTEND;TZID=Europe/Madrid:20270228T235959
+DTSTAMP:20270228T001500Z
+DESCRIPTION:https://events.linuxfoundation.org/overture-member-summit/
+LOCATION:San Juan\, Puerto Rico
+ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AGNTSummit Sydney
 DTSTART;TZID=Europe/Madrid:20270303T000000
 DTEND;TZID=Europe/Madrid:20270303T235959
@@ -107,13 +116,13 @@ LOCATION:Sydney\, Australi
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Container Days
-DTSTART;TZID=Europe/Madrid:20230331T000000
-DTEND;TZID=Europe/Madrid:20230331T235959
-DTSTAMP:20230331T000000Z
-DESCRIPTION:https://sessionize.com/containerdays-2023
-LOCATION:Hamburg\, Germany
-ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
+SUMMARY:OpenSearchCon India
+DTSTART;TZID=Europe/Madrid:20270131T000000
+DTEND;TZID=Europe/Madrid:20270131T235959
+DTSTAMP:20270131T001500Z
+DESCRIPTION:https://events.linuxfoundation.org/opensearchcon-india/
+LOCATION:Bengaluru\, Indi
+ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Codemotion Conference Madrid 2023
@@ -131,6 +140,15 @@ DTEND;TZID=Europe/Madrid:20230202T235959
 DTSTAMP:20230202T000000Z
 DESCRIPTION:https://kubevirt.io/summit/
 LOCATION:Virtual
+ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Container Days
+DTSTART;TZID=Europe/Madrid:20230331T000000
+DTEND;TZID=Europe/Madrid:20230331T235959
+DTSTAMP:20230331T000000Z
+DESCRIPTION:https://sessionize.com/containerdays-2023
+LOCATION:Hamburg\, Germany
 ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
 END:VEVENT
 BEGIN:VEVENT
