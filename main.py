@@ -2,6 +2,7 @@
 
 import os
 import re
+import sys
 import glob
 import pytz
 
@@ -32,7 +33,7 @@ def scrape_lf_upcoming_events(_soup):
         DICT_EVENTS.append(
             {'name': event_info[0],
              'date': event_info[1],
-             'location': event_info[2].strip(' and'),
+             'location': event_info[2].removesuffix(' and').strip(),
              'cfp': event_info[-1],
              'url': event.find(href=True)['href'],
              'organizer': "Linux Foundation"}
@@ -87,12 +88,15 @@ def create_icalendar():  # https://learnpython.com/blog/working-with-icalendar-w
 
 
 if __name__ == '__main__':
-    r = requests.get(url=LF_UPCOMING_EVENTS)
+    r = requests.get(url=LF_UPCOMING_EVENTS, timeout=30)
+    r.raise_for_status()
     soup = BeautifulSoup(r.content, 'html.parser')
     # print(soup.body.prettify())
 
     # scrape events
     scrape_lf_upcoming_events(soup)
+    if not DICT_EVENTS:
+        sys.exit("No events scraped; refusing to overwrite the calendar")
 
     # create iCalendar
     create_icalendar()
