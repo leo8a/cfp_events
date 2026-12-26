@@ -28,6 +28,9 @@ jobs:
       - name: Clean out iCalendar
         run: .github/icalendar_clean.sh
 
+      - name: Check iCalendar UIDs
+        run: python .github/icalendar_uid_check.py
+
       - name: Check modified iCalendar
         id: icalendar_check
         run: .github/icalendar_check.sh
