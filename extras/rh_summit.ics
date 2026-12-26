@@ -2,6 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:<CFP Calendar>
 BEGIN:VEVENT
+UID:rh-summit-2023@cfp_events
 SUMMARY:Red Hat Summit
 DTSTART;TZID=Europe/Madrid:20230111T000000Z
 DTEND;TZID=Europe/Madrid:20230111T235959Z
@@ -11,6 +12,7 @@ LOCATION:Boston\, United States
 ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
 END:VEVENT
 BEGIN:VEVENT
+UID:rh-networking-summit-2023@cfp_events
 SUMMARY:Red Hat Networking Summit 2023
 DTSTART;TZID=Europe/Madrid:20230203T000000Z
 DTEND;TZID=Europe/Madrid:20230203T235959Z

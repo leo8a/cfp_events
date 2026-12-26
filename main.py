@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 
 import os
+import re
 import glob
 import pytz
 
@@ -8,6 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from datetime import datetime
+from urllib.parse import urlparse
 from dateutil.parser import parse
 
 from icalendar import Calendar, Event, vCalAddress, vText
@@ -51,6 +53,11 @@ def create_icalendar():  # https://learnpython.com/blog/working-with-icalendar-w
         event = Event()
         event.add('summary', _event['name'])
         event.add('description', _event['url'])
+
+        # Stable UID: URL path + edition year (event date, falling back to the deadline if TBA)
+        year = re.search(r'\d{4}', _event['date'])
+        slug = urlparse(_event['url']).path.strip('/').replace('/', '-')
+        event.add('uid', f"{slug}-{year.group() if year else deadline.year}@cfp_events")
 
         # Add date parameters
         event.add('dtstamp', datetime(deadline.year, deadline.month, deadline.day, 0, 0, 0, tzinfo=TIMEZONE))
