@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:The Linux Foundation Member Summit
 DTSTART;TZID=Europe/Madrid:20271222T000000
 DTEND;TZID=Europe/Madrid:20271222T235959
-DTSTAMP:20271222T001500Z
+DTSTAMP:20271221T230000Z
 UID:lf-member-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/lf-member-summit/
 LOCATION:Half Moon Bay\, United States
@@ -15,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:OpenShellCon Europe
 DTSTART;TZID=Europe/Madrid:20270104T000000
 DTEND;TZID=Europe/Madrid:20270104T235959
-DTSTAMP:20270104T001500Z
+DTSTAMP:20270103T230000Z
 UID:kubecon-cloudnativecon-europe-co-located-events-openshellcon-2027@cfp_
  events
 DESCRIPTION:https://events.linuxfoundation.org/kubecon-cloudnativecon-euro
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:OpenSearchCon Europe
 DTSTART;TZID=Europe/Madrid:20270104T000000
 DTEND;TZID=Europe/Madrid:20270104T235959
-DTSTAMP:20270104T001500Z
+DTSTAMP:20270103T230000Z
 UID:opensearchcon-europe-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/opensearchcon-europe/
 LOCATION:Berlin\, Germany
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:HPSF Conference
 DTSTART;TZID=Europe/Madrid:20270117T000000
 DTEND;TZID=Europe/Madrid:20270117T235959
-DTSTAMP:20270117T001500Z
+DTSTAMP:20270116T230000Z
 UID:hpsf-conference-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/hpsf-conference/
 LOCATION:Montreal\, Canada
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:Confidential Computing Summit
 DTSTART;TZID=Europe/Madrid:20270125T000000
 DTEND;TZID=Europe/Madrid:20270125T235959
-DTSTAMP:20270125T001500Z
+DTSTAMP:20270124T230000Z
 UID:confidential-computing-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/confidential-computing-summ
  it/
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:AGNTCon + MCPCon North America: The AI Agents Conference
 DTSTART;TZID=Europe/Madrid:20270118T000000
 DTEND;TZID=Europe/Madrid:20270118T235959
-DTSTAMP:20270118T001500Z
+DTSTAMP:20270117T230000Z
 UID:agntcon-mcpcon-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agntcon-mcpcon-north-americ
  a/
@@ -69,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:AGL All Member Meeting Japan
 DTSTART;TZID=Europe/Madrid:20270321T000000
 DTEND;TZID=Europe/Madrid:20270321T235959
-DTSTAMP:20270321T001500Z
+DTSTAMP:20270320T230000Z
 UID:agl-amm-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agl-amm/
 LOCATION:Tokyo\, Japan
@@ -80,7 +80,7 @@ SUMMARY:Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon
  + PyTorch Conference + vLLM Conference
 DTSTART;TZID=Europe/Madrid:20270110T000000
 DTEND;TZID=Europe/Madrid:20270110T235959
-DTSTAMP:20270110T001500Z
+DTSTAMP:20270109T230000Z
 UID:open-nexus-china-2027@cfp_events
 DESCRIPTION:https://www.lfopensource.cn/open-nexus-china/
 LOCATION:Shanghai\, China
@@ -90,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:Embedded Open Source Summit North America
 DTSTART;TZID=Europe/Madrid:20270202T000000
 DTEND;TZID=Europe/Madrid:20270202T235959
-DTSTAMP:20270202T001500Z
+DTSTAMP:20270201T230000Z
 UID:embedded-open-source-summit-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/embedded-open-source-summit
  -north-america/
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:Open Source Summit North America
 DTSTART;TZID=Europe/Madrid:20270202T000000
 DTEND;TZID=Europe/Madrid:20270202T235959
-DTSTAMP:20270202T001500Z
+DTSTAMP:20270201T230000Z
 UID:open-source-summit-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/open-source-summit-north-am
  erica/
@@ -112,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:Overture Member Summit
 DTSTART;TZID=Europe/Madrid:20270228T000000
 DTEND;TZID=Europe/Madrid:20270228T235959
-DTSTAMP:20270228T001500Z
+DTSTAMP:20270227T230000Z
 UID:overture-member-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/overture-member-summit/
 LOCATION:San Juan\, Puerto Rico
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:AGNTSummit Sydney
 DTSTART;TZID=Europe/Madrid:20270303T000000
 DTEND;TZID=Europe/Madrid:20270303T235959
-DTSTAMP:20270303T001500Z
+DTSTAMP:20270302T230000Z
 UID:agntsummit-sydney-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agntsummit-sydney/
 LOCATION:Sydney\, Australia
@@ -132,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:OpenSearchCon India
 DTSTART;TZID=Europe/Madrid:20270131T000000
 DTEND;TZID=Europe/Madrid:20270131T235959
-DTSTAMP:20270131T001500Z
+DTSTAMP:20270130T230000Z
 UID:opensearchcon-india-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/opensearchcon-india/
 LOCATION:Bengaluru\, India
