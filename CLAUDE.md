@@ -1,0 +1,33 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+A small scraper (self-described as "very simple and fragile") that builds a subscribable iCalendar of conference CFP deadlines. `assets/cfp_calendar.ics` is the published artifact; users subscribe to its raw GitHub URL, so the path and filename must not change.
+
+## Commands
+
+```bash
+pip install -r requirements.txt
+python main.py                      # scrape + write assets/cfp_calendar.ics, prints parsed events
+.github/icalendar_clean.sh          # post-process the .ics (CI always runs this after main.py)
+```
+
+There are no tests, linters, or build steps.
+
+## Pipeline
+
+The nightly GitHub Action (`.github/workflows/nightly.yml`, runs on push to `main` and daily at 00:01 UTC):
+
+1. `main.py` fetches the Linux Foundation calendar page (`LF_UPCOMING_EVENTS`) and parses `<article class="cell medium-6 large-4 callout large-margin-bottom">` cards with BeautifulSoup. Each card's text is split on tabs. The scraper reads name, date, and location by index, and takes the CFP status from the last field. Cards whose status is `Closed`, `No Call for Proposals`, or `Details Coming Soon` are skipped.
+2. The CFP deadline comes from the last three whitespace-separated tokens of the CFP status string, parsed with `dateutil`. Each event becomes an all-day-ish VEVENT (00:00–23:59:59, Europe/Madrid) on the deadline date.
+3. Every `extras/*.ics` file is parsed as a full `VCALENDAR` and added as a **nested sub-component** of the main calendar. Manually curated, non-LF events (Red Hat Summit, KubeVirt Summit, etc.) go in `extras/` as standalone `VCALENDAR` files using the same `VERSION`/`PRODID:<CFP Calendar>` headers.
+4. `.github/icalendar_clean.sh` flattens those nested calendars with `sed`. It keeps only the first `BEGIN:VCALENDAR`, `VERSION:2.0`, and `PRODID:<CFP Calendar>` lines and the last `END:VCALENDAR`, and deletes all the others. If you change the `PRODID`/`VERSION` values in `main.py` or in extras files, update this script too.
+5. `.github/icalendar_check.sh` diffs the asset. When it changed, CI commits it as `🤖 Nightly CFP Calendar Build`. That's why most git history is bot commits.
+
+## Gotchas
+
+- Scraping depends on the LF page's exact CSS classes and text layout. When the site changes, events silently disappear or end up with garbled fields.
+- `location.strip(' and')` strips *characters*, not the suffix. That's why the committed asset has truncated locations such as `Spai` and `C`.
+- Running `main.py` locally overwrites `assets/cfp_calendar.ics` with an un-flattened file. Run the clean script, or don't commit the result.
