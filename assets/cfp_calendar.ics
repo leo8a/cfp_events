@@ -6,6 +6,7 @@ SUMMARY:The Linux Foundation Member Summit
 DTSTART;TZID=Europe/Madrid:20271222T000000
 DTEND;TZID=Europe/Madrid:20271222T235959
 DTSTAMP:20271222T001500Z
+UID:lf-member-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/lf-member-summit/
 LOCATION:Half Moon Bay\, United States
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -15,6 +16,8 @@ SUMMARY:OpenShellCon Europe
 DTSTART;TZID=Europe/Madrid:20270104T000000
 DTEND;TZID=Europe/Madrid:20270104T235959
 DTSTAMP:20270104T001500Z
+UID:kubecon-cloudnativecon-europe-co-located-events-openshellcon-2027@cfp_
+ events
 DESCRIPTION:https://events.linuxfoundation.org/kubecon-cloudnativecon-euro
  pe/co-located-events/openshellcon/
 LOCATION:Barcelona\, Spai
@@ -25,6 +28,7 @@ SUMMARY:OpenSearchCon Europe
 DTSTART;TZID=Europe/Madrid:20270104T000000
 DTEND;TZID=Europe/Madrid:20270104T235959
 DTSTAMP:20270104T001500Z
+UID:opensearchcon-europe-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/opensearchcon-europe/
 LOCATION:Berlin\, Germany
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -34,6 +38,7 @@ SUMMARY:HPSF Conference
 DTSTART;TZID=Europe/Madrid:20270117T000000
 DTEND;TZID=Europe/Madrid:20270117T235959
 DTSTAMP:20270117T001500Z
+UID:hpsf-conference-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/hpsf-conference/
 LOCATION:Montreal\, C
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -43,6 +48,7 @@ SUMMARY:Confidential Computing Summit
 DTSTART;TZID=Europe/Madrid:20270125T000000
 DTEND;TZID=Europe/Madrid:20270125T235959
 DTSTAMP:20270125T001500Z
+UID:confidential-computing-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/confidential-computing-summ
  it/
 LOCATION:San Francisco\, United States
@@ -53,6 +59,7 @@ SUMMARY:AGNTCon + MCPCon North America: The AI Agents Conference
 DTSTART;TZID=Europe/Madrid:20270118T000000
 DTEND;TZID=Europe/Madrid:20270118T235959
 DTSTAMP:20270118T001500Z
+UID:agntcon-mcpcon-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agntcon-mcpcon-north-americ
  a/
 LOCATION:San Francisco\, United States
@@ -63,6 +70,7 @@ SUMMARY:AGL All Member Meeting Japan
 DTSTART;TZID=Europe/Madrid:20270321T000000
 DTEND;TZID=Europe/Madrid:20270321T235959
 DTSTAMP:20270321T001500Z
+UID:agl-amm-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agl-amm/
 LOCATION:Tokyo\, Jap
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -73,6 +81,7 @@ SUMMARY:Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon
 DTSTART;TZID=Europe/Madrid:20270110T000000
 DTEND;TZID=Europe/Madrid:20270110T235959
 DTSTAMP:20270110T001500Z
+UID:open-nexus-china-2027@cfp_events
 DESCRIPTION:https://www.lfopensource.cn/open-nexus-china/
 LOCATION:Shanghai\, Chi
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -82,6 +91,7 @@ SUMMARY:Embedded Open Source Summit North America
 DTSTART;TZID=Europe/Madrid:20270202T000000
 DTEND;TZID=Europe/Madrid:20270202T235959
 DTSTAMP:20270202T001500Z
+UID:embedded-open-source-summit-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/embedded-open-source-summit
  -north-america/
 LOCATION:Vancouver\, C
@@ -92,6 +102,7 @@ SUMMARY:Open Source Summit North America
 DTSTART;TZID=Europe/Madrid:20270202T000000
 DTEND;TZID=Europe/Madrid:20270202T235959
 DTSTAMP:20270202T001500Z
+UID:open-source-summit-north-america-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/open-source-summit-north-am
  erica/
 LOCATION:Vancouver\, C
@@ -102,6 +113,7 @@ SUMMARY:Overture Member Summit
 DTSTART;TZID=Europe/Madrid:20270228T000000
 DTEND;TZID=Europe/Madrid:20270228T235959
 DTSTAMP:20270228T001500Z
+UID:overture-member-summit-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/overture-member-summit/
 LOCATION:San Juan\, Puerto Rico
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -111,6 +123,7 @@ SUMMARY:AGNTSummit Sydney
 DTSTART;TZID=Europe/Madrid:20270303T000000
 DTEND;TZID=Europe/Madrid:20270303T235959
 DTSTAMP:20270303T001500Z
+UID:agntsummit-sydney-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/agntsummit-sydney/
 LOCATION:Sydney\, Australi
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
@@ -120,15 +133,27 @@ SUMMARY:OpenSearchCon India
 DTSTART;TZID=Europe/Madrid:20270131T000000
 DTEND;TZID=Europe/Madrid:20270131T235959
 DTSTAMP:20270131T001500Z
+UID:opensearchcon-india-2027@cfp_events
 DESCRIPTION:https://events.linuxfoundation.org/opensearchcon-india/
 LOCATION:Bengaluru\, Indi
 ORGANIZER;NAME="Linux Foundation":MAILTO:events@linuxfoundation.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Container Days
+DTSTART;TZID=Europe/Madrid:20230331T000000
+DTEND;TZID=Europe/Madrid:20230331T235959
+DTSTAMP:20230331T000000Z
+UID:container-days-2023@cfp_events
+DESCRIPTION:https://sessionize.com/containerdays-2023
+LOCATION:Hamburg\, Germany
+ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Codemotion Conference Madrid 2023
 DTSTART;TZID=Europe/Madrid:20230222T000000
 DTEND;TZID=Europe/Madrid:20230222T235959
 DTSTAMP:20230222T000000Z
+UID:codemotion-madrid-2023@cfp_events
 DESCRIPTION:https://extra.codemotion.com/madrid23-cfp/
 LOCATION:Madrid\, Spain
 ORGANIZER;NAME="Red Hat":MAILTO:speakers@codemotion.it
@@ -138,17 +163,9 @@ SUMMARY:KubeVirt Summit 2023
 DTSTART;TZID=Europe/Madrid:20230202T000000
 DTEND;TZID=Europe/Madrid:20230202T235959
 DTSTAMP:20230202T000000Z
+UID:kubevirt-summit-2023@cfp_events
 DESCRIPTION:https://kubevirt.io/summit/
 LOCATION:Virtual
-ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Container Days
-DTSTART;TZID=Europe/Madrid:20230331T000000
-DTEND;TZID=Europe/Madrid:20230331T235959
-DTSTAMP:20230331T000000Z
-DESCRIPTION:https://sessionize.com/containerdays-2023
-LOCATION:Hamburg\, Germany
 ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
 END:VEVENT
 BEGIN:VEVENT
@@ -156,6 +173,7 @@ SUMMARY:Red Hat Summit
 DTSTART;TZID=Europe/Madrid:20230111T000000
 DTEND;TZID=Europe/Madrid:20230111T235959
 DTSTAMP:20230111T000000Z
+UID:rh-summit-2023@cfp_events
 DESCRIPTION:https://www.redhat.com/en/summit
 LOCATION:Boston\, United States
 ORGANIZER;NAME="Red Hat":MAILTO:events@redhat.com
@@ -165,6 +183,7 @@ SUMMARY:Red Hat Networking Summit 2023
 DTSTART;TZID=Europe/Madrid:20230203T000000
 DTEND;TZID=Europe/Madrid:20230203T235959
 DTSTAMP:20230203T000000Z
+UID:rh-networking-summit-2023@cfp_events
 DESCRIPTION:https://forms.gle/XyEiVm65cqfQ6cQh8
 LOCATION:Virtual
 ORGANIZER;NAME="Red Hat":MAILTO:rh-networking-summit@redhat.com
