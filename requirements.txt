@@ -4,7 +4,6 @@ charset-normalizer==3.5.3
 icalendar==7.3.3
 idna==3.22
 python-dateutil==4.0.0
-pytz==2026.6
 requests==2.34.2
 soupsieve==4.1.6
 typing_extensions==4.16.0

@@ -21,4 +21,4 @@ Basically, it boils down to the following steps:
 
 ## Add events manually
 
-If you feel conformable with [RFC-5546](https://www.rfc-editor.org/rfc/rfc5546) and want to write your own events, you may use the `extra` folder to drop custom `*.ics` files manually. These files will be merged to the [generated iCalendar](assets/cfp_calendar.ics) nightly.
+If you feel comfortable with [RFC 5545](https://www.rfc-editor.org/rfc/rfc5545) and want to write your own events, you may use the `extras` folder to drop custom `*.ics` files manually. These files will be merged to the [generated iCalendar](assets/cfp_calendar.ics) nightly. Every event needs its own unique `UID:` line, otherwise the nightly build fails.

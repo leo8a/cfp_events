@@ -4,18 +4,18 @@ import os
 import re
 import sys
 import glob
-import pytz
 
 import requests
 from bs4 import BeautifulSoup
 
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 from dateutil.parser import parse
 
 from icalendar import Calendar, Event, vCalAddress, vText
 
-TIMEZONE = pytz.timezone("Europe/Madrid")
+TIMEZONE = ZoneInfo("Europe/Madrid")
 LF_UPCOMING_EVENTS = "https://events.linuxfoundation.org/about/calendar/"
 
 DICT_EVENTS = []
